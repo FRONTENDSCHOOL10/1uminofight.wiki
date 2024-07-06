@@ -2,7 +2,7 @@
 <details>
 <summary>🟢Conventions</summary>
 <div markdown="1">
--[[Branch Convention|브랜치 컨벤션]]
+- [[Branch Convention|브랜치 컨벤션]]
 </div>
 </details>
 
