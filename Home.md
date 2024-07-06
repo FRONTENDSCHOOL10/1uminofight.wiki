@@ -1,1 +1,2 @@
-Welcome to the 1uminofight wiki!
+멋쟁이사자처럼 프론트엔드 스쿨 10기
+바닐라프로젝트 1조 루미노빠이트 wiki 입니다. 
