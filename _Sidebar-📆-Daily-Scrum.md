@@ -1,6 +1,6 @@
 <h1>🌟1uminofight🌟</h1>
   <ul>
-    <li>[팀원 소개👀](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/%F0%9F%8C%9F%EB%A3%A8%EB%AF%B8%EB%85%B8%EB%B9%A0%EC%9D%B4%ED%8A%B8%F0%9F%8C%9F%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)</li>
+    <li><a href="https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/%F0%9F%8C%9F%EB%A3%A8%EB%AF%B8%EB%85%B8%EB%B9%A0%EC%9D%B4%ED%8A%B8%F0%9F%8C%9F%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C">팀원 소개👀</li>
 
 
 <h1>📚 Project Rules</h1>
