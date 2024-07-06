@@ -18,7 +18,7 @@
 # 📆 Daily Scrum
 
 <details>
-<summary>목록</summary>
+<summary>list</summary>
 <div markdown="1">
 - [[2024.07.08|2024.07.08]]
 </div>
