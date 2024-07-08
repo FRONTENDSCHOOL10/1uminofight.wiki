@@ -22,7 +22,7 @@
 <details>
 <summary>List</summary>
 <div markdown="1">
-- [[2024.07.08|2024.07.08]]
+- [[2024-07-09(화)|2024-07-09(화)]]
 </div>
 </details>
 
