@@ -30,3 +30,6 @@
 |28|29|30|31|
 
 ## 🔗 Git Branch Policy
+<a href="#">
+	<img src="https://github.com/FRONTENDSCHOOL10/1uminofight/assets/148742038/0631b87d-dabb-437f-8d53-fc5cbb06d842" width="600px" alt="sample image">
+</a>
