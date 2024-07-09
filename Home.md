@@ -34,7 +34,7 @@
 
 
 ## 💻 개발 명세서
-1uminofight : https://docs.google.com/spreadsheets/d/1Mj61e6CngdhazIp1C7IhA3mFeopwl9Mn8n9XB-pGEBI/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1Mj61e6CngdhazIp1C7IhA3mFeopwl9Mn8n9XB-pGEBI/edit?usp=sharing
 
 
 ## 🔗 Git Branch Policy
