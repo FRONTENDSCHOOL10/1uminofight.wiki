@@ -42,7 +42,7 @@ https://docs.google.com/spreadsheets/d/1cHMj71E_7AiBhr2WnOD1IniWG2REH8mUc-O3uetC
 	<img src="https://github.com/FRONTENDSCHOOL10/1uminofight/assets/148742038/d7fab8aa-647e-427b-8e0c-ed3a499eea9b" width="600px" alt="sample image">
 </a>
 
-> ### pr reviewe <br>
+> ### pr review <br>
 > 손승우 → 오정호 <br>
 > 오정호 → 이서연 <br>
 > 이서연 → 정은선 <br>
