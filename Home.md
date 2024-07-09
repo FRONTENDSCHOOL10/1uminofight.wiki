@@ -6,18 +6,22 @@
 - 개발 기간: 2024-07-05 ~ 2024-07-19
 - 개발 인원: 4명 
 
+
 ## 👨‍👨‍👧‍👦 Team Member: 4명 
 - [손승우](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/%F0%9F%8C%9F%EB%A3%A8%EB%AF%B8%EB%85%B8%EB%B9%A0%EC%9D%B4%ED%8A%B8%F0%9F%8C%9F%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C):
 - [오정호](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/%F0%9F%8C%9F%EB%A3%A8%EB%AF%B8%EB%85%B8%EB%B9%A0%EC%9D%B4%ED%8A%B8%F0%9F%8C%9F%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C):
 - [이서연](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/%F0%9F%8C%9F%EB%A3%A8%EB%AF%B8%EB%85%B8%EB%B9%A0%EC%9D%B4%ED%8A%B8%F0%9F%8C%9F%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C):
 - [정은선](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/%F0%9F%8C%9F%EB%A3%A8%EB%AF%B8%EB%85%B8%EB%B9%A0%EC%9D%B4%ED%8A%B8%F0%9F%8C%9F%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C): <br>
 
+
 ## 🛠️Skill
 <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 <img src="https://img.shields.io/badge/POCKETBASE-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black"> <img src="https://img.shields.io/badge/Swiper-6332F6?style=for-the-badge&logo=Swiper&logoColor=white"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/> <img src="https://img.shields.io/badge/VisualStudioCode-00A2FF?style=for-the-badge"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"> <br>
 
+
 ## 🛠️Team Collaboration Tool
 <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=Discord&logoColor=white"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white"> <br>
+
 
 ## 🗓️ Daily Scrum
 일|월|화|수|목|금|토
@@ -32,9 +36,6 @@
 ## 💻 개발 명세서
 1uminofight : https://docs.google.com/spreadsheets/d/1Mj61e6CngdhazIp1C7IhA3mFeopwl9Mn8n9XB-pGEBI/edit?usp=sharing
 
-<!--EndFragment-->
-</body>
-</html>
 
 ## 🔗 Git Branch Policy
 <a href="#">
