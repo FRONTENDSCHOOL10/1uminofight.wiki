@@ -39,7 +39,7 @@ https://docs.google.com/spreadsheets/d/1cHMj71E_7AiBhr2WnOD1IniWG2REH8mUc-O3uetC
 
 ## 🔗 Git Branch Policy
 <a href="#">
-	<img src="https://github.com/FRONTENDSCHOOL10/1uminofight/assets/148742038/d7fab8aa-647e-427b-8e0c-ed3a499eea9b" width="600px" alt="sample image">
+	<img src="https://github.com/FRONTENDSCHOOL10/1uminofight/assets/148742038/a29980c4-b89a-4c14-990a-5fab727c6fee" width="600px" alt="sample image">
 </a>
 
 ### 📍 pr reviewe <br>
