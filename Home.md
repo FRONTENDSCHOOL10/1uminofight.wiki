@@ -28,6 +28,14 @@
 |21|22|23|24|25|26|27
 |28|29|30|31|
 
+
+## 💻 개발 명세서
+1uminofight : https://docs.google.com/spreadsheets/d/1Mj61e6CngdhazIp1C7IhA3mFeopwl9Mn8n9XB-pGEBI/edit?usp=sharing
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## 🔗 Git Branch Policy
 <a href="#">
 	<img src="https://github.com/FRONTENDSCHOOL10/1uminofight/assets/148742038/d7fab8aa-647e-427b-8e0c-ed3a499eea9b" width="600px" alt="sample image">
