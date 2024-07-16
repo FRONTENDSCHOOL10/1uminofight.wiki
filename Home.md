@@ -28,7 +28,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 ||1|2|3|4|5|6
 |7|8|[9](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-09%28%ED%99%94%29)|[10](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-10%28%EC%88%98%29)|[11](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-11(%EB%AA%A9))|12|13
-|14|[15](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-15%28%EC%9B%94%29)|16|17|18|19|20
+|14|[15](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-15%28%EC%9B%94%29)|[16](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-16%28%ED%99%94%29)|[17](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-17%28%EC%88%98%29)|[18](https://github.com/FRONTENDSCHOOL10/1uminofight/wiki/2024-07-18%28%EB%AA%A9%29)|19|20
 |21|22|23|24|25|26|27
 |28|29|30|31|
 
