@@ -34,7 +34,7 @@
 
 
 ## 💻 개발 명세서
-https://docs.google.com/spreadsheets/d/1cHMj71E_7AiBhr2WnOD1IniWG2REH8mUc-O3uetCa0A/edit?usp=sharing
+![image (5)](https://github.com/user-attachments/assets/16e0d85b-62ee-442a-a30d-f0c02400faf9)
 
 
 ## 🔗 Git Branch Policy
